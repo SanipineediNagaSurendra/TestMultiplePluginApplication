@@ -1,0 +1,8 @@
+{
+  "platformName": "Android",
+  "automationName": "Uiautomator2",
+  "deviceName": "93KAX08G4E",
+  "app":"Downloads/ApiDemos-debug.apk",
+  "noReset": false,
+  "serverUrl": "http://127.0.0.1:4723"
+}
